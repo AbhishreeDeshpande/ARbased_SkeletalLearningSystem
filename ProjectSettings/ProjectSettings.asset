@@ -845,11 +845,11 @@ PlayerSettings:
   m_MobileRenderingPath: 1
   metroPackageName: SkeletonDemo
   metroPackageVersion: 
-  metroCertificatePath: 
+  metroCertificatePath: Assets/WSATestCertificate.pfx
   metroCertificatePassword: 
-  metroCertificateSubject: 
-  metroCertificateIssuer: 
-  metroCertificateNotAfter: 0000000000000000
+  metroCertificateSubject: DefaultCompany
+  metroCertificateIssuer: DefaultCompany
+  metroCertificateNotAfter: 809aed9d3fdbdd01
   metroApplicationDescription: SkeletonDemo
   wsaImages: {}
   metroTileShortName: 
@@ -918,7 +918,7 @@ PlayerSettings:
   hmiLogStartupTiming: 0
   hmiCpuConfiguration: 
   apiCompatibilityLevel: 6
-  activeInputHandler: 0
+  activeInputHandler: 2
   windowsGamepadBackendHint: 0
   cloudProjectId: 4318a78d-f912-4dee-8d6f-7b0e155e5aef
   framebufferDepthMemorylessMode: 0
